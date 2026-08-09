@@ -594,10 +594,6 @@ local POST_TELEPORT_SCRIPT = [=[
                 if joinScreen and joinScreen:IsA("ScreenGui") then
                     joinScreen.DisplayOrder = 100
                 end
-                local loadingScreen = PlayerGui:FindFirstChild("Loading")
-                if loadingScreen and loadingScreen:IsA("ScreenGui") then
-                    loadingScreen.DisplayOrder = 99
-                end
                 local galaxyScreen = PlayerGui:FindFirstChild("GalaxyLoading")
                 if galaxyScreen and galaxyScreen:IsA("ScreenGui") then
                     galaxyScreen.DisplayOrder = 98
